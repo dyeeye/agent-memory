@@ -3,4 +3,5 @@
 | Topic | Agreement | Saved |
 |---|---|---|
 | Topic | Agreement | Saved |
-| contact | Adam Weber, senior buyer., space: max-account-assistant | 2026-11-27 |
+| Topic | Agreement | Saved |
+| contact | Andy Weber, senior buyer. | 2026-11-27 |
